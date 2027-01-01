@@ -1,0 +1,1 @@
+Ami (網) — live dynamic hooking on Android via LSPosed, driven by MCP. Install, replace, or remove Java hooks at runtime; run in-process Java eval; load Rhino `.js` recipes; hot-reload the module without restarting the target; stream hook events and errors — all from an MCP host.
